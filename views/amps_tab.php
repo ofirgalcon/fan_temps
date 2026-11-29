@@ -1,11 +1,6 @@
 <div id="amps"></div>
 
-<!-- <div id="lister" style="font-size: large; float: right;">
-    <a href="/show/listing/fan_temps/fan_temps" title="List">
-        <i class="btn btn-default tab-btn fa fa-list"></i>
-    </a>
-</div> -->
-<h2><i class="fa fa-power-off"></i> <span data-i18n="fan_temps.tabtitle_amps"></span></h2>
+<h2 data-i18n="fan_temps.tabtitle_amps"></h2>
 
 <div id="apms-msg" data-i18n="listing.loading" class="col-lg-12 text-center"></div>
 
