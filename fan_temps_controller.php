@@ -178,28 +178,21 @@ class Fan_temps_controller extends Module_controller
     }
     
     /**
-     * Get list data for widget
-     *
-     * @param string $column Column to summarize
+     * Get keyboard language distribution for widget
      **/
-    public function get_list($column = '')
+    public function get_keyboard_language()
     {
-        if ($column == 'keyboard_language') {
-            $sql = "SELECT keyboard_language AS label, COUNT(*) AS count
-                    FROM fan_temps
-                    LEFT JOIN reportdata USING (serial_number)
-                    ".get_machine_group_filter()."
-                    AND keyboard_language IS NOT NULL 
-                    AND keyboard_language <> ''
-                    GROUP BY keyboard_language
-                    ORDER BY count DESC";
-                    
-            $obj = new View();
-            $queryobj = new Fan_temps_model();
-            $obj->view('json', array('msg' => $queryobj->query($sql)));
-        } else {
-            $obj = new View();
-            $obj->view('json', array('msg' => array()));
-        }
+        $sql = "SELECT keyboard_language AS label, COUNT(*) AS count
+                FROM fan_temps
+                LEFT JOIN reportdata USING (serial_number)
+                ".get_machine_group_filter()."
+                AND keyboard_language IS NOT NULL
+                AND keyboard_language <> ''
+                GROUP BY keyboard_language
+                ORDER BY count DESC";
+
+        $obj = new View();
+        $queryobj = new Fan_temps_model();
+        $obj->view('json', array('msg' => $queryobj->query($sql)));
     }
 } // End class Fan_temps_controller

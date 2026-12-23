@@ -38,7 +38,7 @@
     "shutdown9_short": "9 - Battery Over Voltage",
     "shutdown8_short": "8 - Software Forced Shutdown",
     "shutdown7_short": "7 - UPS Signal",
-    "shutdown6_short": "6 -Low Power (Power Loss)",
+    "shutdown6_short": "6 - Low Power (Power Loss)",
     "shutdown5_short": "5 - User Initiated",
     "shutdown4_short": "4 - Sleep Timer",
     "shutdown3_short": "3 - Power Switch Initiated",
